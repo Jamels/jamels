@@ -12,16 +12,27 @@
 
 Product engineer and co-founder of [XTRAiNR](https://xtrainr.ai).
 
-My interests include software engineering, applied AI, cybersecurity.
+Interested in software engineering, AI, cybersecurity and self-hosting.
+
+I build things that solve my own problems, occasionally creating more problems in the process.
+
+Yes, I use AI. No, I don't see a problem with that. 🫪
 
 
-## Recognition & Entrepreneurship
+## Recognition & Entrepreneurship 
 
 | Recognition | Organisation | Year |
 | :--- | :--- | :--- |
 | [Most Promising Startup - Winner](https://www.linkedin.com/posts/rmit-activator_rmitactivator-startup-pitchnight-activity-7488428179179712512-IOsm) | RMIT Activator | 2026 |
 | [RMIT Activator Showcase](https://www.linkedin.com/posts/rmitactivator-startupcommunity-innovation-ugcPost-7533014591463768064-oJcX/) | RMIT Activator | 2026 |
 | [Origin Australia - Finalist](https://www.linkedin.com/posts/medtechactuator_founder-preaccelerator-medtech-activity-7501154656258277376-yQ7p) | MedTech Actuator | 2026 |
+
+## Personal Projects
+
+| Project | Description |
+| :--- | :--- |
+| **[NetWatch](https://github.com/Jamels/netwatch)** | Terminal-based Wi-Fi surveying and network performance monitoring. Because guessing where the Wi-Fi gets worse isn't a diagnostic method. |
+| **[TRACR](https://github.com/Jamels/tracr)** | Network policy diagnostics, certificate inspection and connectivity analysis. Because "connection failed" tells me absolutely nothing. |
 
 
 ## Technical Stack
@@ -33,6 +44,7 @@ My interests include software engineering, applied AI, cybersecurity.
 **Frameworks & Application Development**
 
 [![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,vite)](https://skillicons.dev)
+
 
 <div align="center">
 
